@@ -29,7 +29,7 @@
 //     date: "30 July 2025",
 //     doi: "https://doi.org/10.1007/978-981-96-4679-1_4",
 //     authors: [
-//       process.env.NEXT_PUBLIC_OWNER_NAME || "Pranav Kumar",
+//       process.env.NEXT_PUBLIC_OWNER_NAME || "Manish Singh",
 //       "MS. S. D. Kumta",
 //     ],
 //     abstract:

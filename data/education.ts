@@ -76,36 +76,7 @@ export const educationData: EducationData[] = [
     color: modernColors.accent,
     icon: GraduationCap,
   },
-  // {
-  //   id: 2,
-  //   degree: "Bachelor of Computer Applications (BCA)",
-  //   institution: "Previous Institution",
-  //   location: "India",
-  //   duration: "2019 - 2022",
-  //   gpa: "7.0/10.0",
-  //   grade: "First Class",
-  //   specialization: "Computer Science & Programming",
-  //   achievements: [
-  //     "Consistent Academic Performance",
-  //     "Programming Competition Participant",
-  //     "Volunteer for Tech Events",
-  //   ],
-  //   coursework: [
-  //     "Programming Fundamentals (C, Java, Python)",
-  //     "Data Structures & Algorithms",
-  //     "Database Systems",
-  //     "Computer Networks",
-  //     "Operating Systems",
-  //     "Software Development",
-  //   ],
-  //   projects: [
-  //     "Library Management System",
-  //     "Student Information System",
-  //     "Basic E-commerce Website",
-  //   ],
-  //   color: modernColors.success,
-  //   icon: GraduationCap,
-  // },
+  
 ];
 
 export const certifications: CertificationData[] = [

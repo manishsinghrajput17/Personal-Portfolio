@@ -152,4 +152,4 @@ portfolio-website/
 
 ---
 
-**Need help?** Contact: pranavsingh9471@gmail.com
+**Need help?** Contact: manishsinghcpr2002@gmail.com

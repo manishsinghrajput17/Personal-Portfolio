@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    // url: "https://pranav26.netlify.app/",
+    
     title: "Manish Singh - Portfolio",
     description:
       "B.Tech Graduate & Software Engineer specializing in Full-Stack Development",
-    siteName: "Pranav Kumar Portfolio",
+    siteName: "Manish Singh Portfolio",
   },
   twitter: {
     card: "summary_large_image",

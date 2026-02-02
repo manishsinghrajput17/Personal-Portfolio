@@ -28,8 +28,8 @@ import { modernColors } from "data/education";
 export default function Portfolio() {
   const handleDownloadResume = () => {
     const link = document.createElement("a");
-    link.href = "/Pranav_Resume.pdf";
-    link.download = "Pranav_Resume.pdf";
+    link.href = "/Manish_Resume.pdf";
+    link.download = "Manish.pdf";
     link.click();
   };
 
